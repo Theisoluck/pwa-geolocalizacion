@@ -3,9 +3,9 @@ const CACHE_STATIC_NAME = CACHE_PREFIX + 'v3';
 const STATIC_FILES = [
   './',
   './index.html',
-  './styles.css?v=3',
-  './geo-helper.js?v=3',
-  './app.js?v=3',
+  './styles.css',
+  './geo-helper.js',
+  './app.js',
   './manifest.json',
   './icons/icon-192.png',
   './icons/icon-512.png'

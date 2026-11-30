@@ -5,8 +5,9 @@
 body {
   margin: 0;
   font-family: system-ui, sans-serif;
-  background: #0f172a;
-  color: #e2e8f0;
+  background: #1c1610;
+  color: #f4e8d4;
+  color-scheme: dark;
 }
 
 header {
@@ -15,7 +16,7 @@ header {
   justify-content: space-between;
   gap: 1rem;
   padding: 1rem;
-  border-bottom: 1px solid #1e293b;
+  border-bottom: 1px solid #3a2d1f;
 }
 
 h1 {
@@ -32,14 +33,14 @@ main {
 #mensaje-estado {
   margin: 0 0 1rem;
   min-height: 1.5em;
-  color: #94a3b8;
+  color: #c9b79c;
 }
 
 .card {
   margin-bottom: 1rem;
   padding: 1rem;
-  background: #1e293b;
-  border: 1px solid #334155;
+  background: #2b2219;
+  border: 1px solid #4a3a28;
   border-radius: 8px;
 }
 
@@ -54,17 +55,17 @@ main {
 }
 
 #aviso-permiso {
-  border-color: #38bdf8;
+  border-color: #e8b54a;
 }
 
 #plan-b {
-  border-color: #f59e0b;
+  border-color: #c98a3f;
 }
 
 .aviso-bloqueo {
   padding: 0.75rem;
-  background: #7f1d1d;
-  color: #fecaca;
+  background: #5a2a1c;
+  color: #ffd2bd;
   border-radius: 6px;
 }
 
@@ -73,7 +74,7 @@ main {
   justify-content: space-between;
   gap: 1rem;
   padding: 0.5rem 0;
-  border-bottom: 1px solid #334155;
+  border-bottom: 1px solid #4a3a28;
 }
 
 .fila-dato:last-of-type {
@@ -81,7 +82,7 @@ main {
 }
 
 .etiqueta {
-  color: #94a3b8;
+  color: #c9b79c;
 }
 
 .badge {
@@ -94,18 +95,18 @@ main {
 }
 
 .precision-alta {
-  background: #064e3b;
-  color: #6ee7b7;
+  background: #3d4a24;
+  color: #dbe8a8;
 }
 
 .precision-aproximada {
-  background: #78350f;
-  color: #fcd34d;
+  background: #5c421c;
+  color: #ffd98a;
 }
 
 .nota {
   margin: 0.75rem 0 0;
-  color: #94a3b8;
+  color: #c9b79c;
   font-size: 0.8rem;
 }
 
@@ -127,14 +128,14 @@ input {
   padding: 0.6rem 0.75rem;
   font: inherit;
   color: inherit;
-  background: #0f172a;
-  border: 1px solid #334155;
+  background: #201911;
+  border: 1px solid #4a3a28;
   border-radius: 8px;
 }
 
 #zona-manual-registrada {
   margin: 0.75rem 0 0;
-  color: #6ee7b7;
+  color: #e8c87a;
 }
 
 .controles {
@@ -149,15 +150,22 @@ button {
   padding: 0.75rem 1rem;
   font: inherit;
   font-weight: 600;
-  color: #0f172a;
-  background: #38bdf8;
+  color: #1c1610;
+  background: #e8b54a;
   border: none;
   border-radius: 8px;
   cursor: pointer;
 }
 
 button:hover {
-  background: #7dd3fc;
+  background: #f2c96b;
+}
+
+button:focus-visible,
+select:focus-visible,
+input:focus-visible {
+  outline: 2px solid #e8b54a;
+  outline-offset: 2px;
 }
 
 [hidden] {

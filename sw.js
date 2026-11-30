@@ -1,4 +1,4 @@
-const CACHE_STATIC_NAME = 'pwa-geo-v1';
+const CACHE_STATIC_NAME = 'pwa-geo-v2';
 const STATIC_FILES = [
   './index.html',
   './styles.css',

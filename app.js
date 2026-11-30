@@ -153,7 +153,14 @@ btnAdjuntar.addEventListener('click', () => {
         return;
       }
 
-      // 'prompt': primero se explica el motivo y se espera un clic directo
+      if (estado === 'prompt') {
+        // 'prompt': primero se explica el motivo y se espera un clic directo
+        mostrarEstado('Revisa el aviso antes de compartir tu ubicación.');
+        avisoPermiso.hidden = false;
+        return;
+      }
+
+      // Estado no reconocido: se trata como 'prompt' por seguridad
       mostrarEstado('Revisa el aviso antes de compartir tu ubicación.');
       avisoPermiso.hidden = false;
     });

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Geolocalización Consciente PWA</title>
+  <link rel="manifest" href="./manifest.json">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header>
+    <h1>Geolocalización Consciente</h1>
+  </header>
+
+  <main>
+    <p id="mensaje-estado" role="status">Sin ubicación adjunta.</p>
+
+    <section id="resultado" class="card" hidden aria-labelledby="titulo-resultado">
+      <h2 id="titulo-resultado">Ubicación adjuntada</h2>
+
+      <div class="fila-dato">
+        <span class="etiqueta">Latitud</span>
+        <span id="valor-latitud">-</span>
+      </div>
+      <div class="fila-dato">
+        <span class="etiqueta">Longitud</span>
+        <span id="valor-longitud">-</span>
+      </div>
+      <div class="fila-dato">
+        <span class="etiqueta">Precisión</span>
+        <span id="valor-precision">-</span>
+      </div>
+      <div class="fila-dato">
+        <span class="etiqueta">Fecha de lectura</span>
+        <span id="valor-fecha">-</span>
+      </div>
+
+      <p id="badge-precision" class="badge">-</p>
+      <p class="nota">El margen de precisión es el radio de confianza del 95 % reportado por el navegador.</p>
+    </section>
+
+    <section id="aviso-permiso" class="card" hidden aria-labelledby="titulo-aviso">
+      <h2 id="titulo-aviso">Antes de compartir tu ubicación</h2>
+      <p>Necesitamos tu ubicación aproximada para adjuntar las coordenadas al reporte técnico y calcular la sucursal más cercana. La lectura se hace solo cuando tú la confirmas y no se envía a ningún servidor.</p>
+      <p>En computadoras sin GPS la precisión puede ser baja o la lectura puede fallar por tiempo de espera. Si eso ocurre, podrás escribir tu zona manualmente.</p>
+      <button id="btn-confirmar-ubicacion" type="button">Compartir mi ubicación</button>
+    </section>
+
+    <section id="plan-b" class="card" hidden aria-labelledby="titulo-plan-b">
+      <h2 id="titulo-plan-b">Ingresa tu zona manualmente</h2>
+      <p id="instruccion-permiso" class="aviso-bloqueo" hidden>El permiso de ubicación está bloqueado. Para reactivarlo, abre el candado o el icono de ajustes del sitio en la barra de direcciones, permite la ubicación y vuelve a intentar.</p>
+
+      <form id="form-zona-manual">
+        <label for="select-estado">Estado</label>
+        <select id="select-estado" required>
+          <option value="">Selecciona un estado</option>
+        </select>
+
+        <label for="input-ciudad">Ciudad o municipio</label>
+        <input type="text" id="input-ciudad" placeholder="Ej. Cuernavaca" required>
+
+        <button type="submit">Usar esta zona</button>
+      </form>
+
+      <p id="zona-manual-registrada" role="status" hidden></p>
+    </section>
+
+    <div class="controles">
+      <button id="btn-adjuntar" type="button">Adjuntar mi ubicación</button>
+    </div>
+  </main>
+
+  <script src="./geo-helper.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

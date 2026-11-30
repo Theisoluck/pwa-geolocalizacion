@@ -1,0 +1,165 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem;
+  border-bottom: 1px solid #1e293b;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+main {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+#mensaje-estado {
+  margin: 0 0 1rem;
+  min-height: 1.5em;
+  color: #94a3b8;
+}
+
+.card {
+  margin-bottom: 1rem;
+  padding: 1rem;
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 8px;
+}
+
+.card h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.1rem;
+}
+
+.card p {
+  margin: 0 0 0.75rem;
+  line-height: 1.5;
+}
+
+#aviso-permiso {
+  border-color: #38bdf8;
+}
+
+#plan-b {
+  border-color: #f59e0b;
+}
+
+.aviso-bloqueo {
+  padding: 0.75rem;
+  background: #7f1d1d;
+  color: #fecaca;
+  border-radius: 6px;
+}
+
+.fila-dato {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #334155;
+}
+
+.fila-dato:last-of-type {
+  border-bottom: none;
+}
+
+.etiqueta {
+  color: #94a3b8;
+}
+
+.badge {
+  display: inline-block;
+  margin: 0.5rem 0 0;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.precision-alta {
+  background: #064e3b;
+  color: #6ee7b7;
+}
+
+.precision-aproximada {
+  background: #78350f;
+  color: #fcd34d;
+}
+
+.nota {
+  margin: 0.75rem 0 0;
+  color: #94a3b8;
+  font-size: 0.8rem;
+}
+
+form {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+label {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+select,
+input {
+  width: 100%;
+  min-height: 48px;
+  padding: 0.6rem 0.75rem;
+  font: inherit;
+  color: inherit;
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 8px;
+}
+
+#zona-manual-registrada {
+  margin: 0.75rem 0 0;
+  color: #6ee7b7;
+}
+
+.controles {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+button {
+  width: 100%;
+  min-height: 48px;
+  padding: 0.75rem 1rem;
+  font: inherit;
+  font-weight: 600;
+  color: #0f172a;
+  background: #38bdf8;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #7dd3fc;
+}
+
+[hidden] {
+  display: none !important;
+}

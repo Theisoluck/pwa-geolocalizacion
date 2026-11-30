@@ -1,6 +1,17 @@
 // Registro del Service Worker
 if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('./sw.js')
+  const teniaControlador = Boolean(navigator.serviceWorker.controller);
+  let recargando = false;
+
+  // Cuando una versión nueva toma el control, se recarga una sola vez
+  // para mostrar los archivos recién publicados.
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!teniaControlador || recargando) return;
+    recargando = true;
+    window.location.reload();
+  });
+
+  navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' })
     .then(() => console.log('Service Worker registrado'))
     .catch((error) => console.log('Error al registrar el Service Worker:', error));
 }
